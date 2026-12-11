@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/m_settings" android:title="@string/settings" />
+    <item android:id="@+id/m_log" android:title="@string/debug_log" />
+    <item android:id="@+id/m_export" android:title="@string/export_progress" />
+    <item android:id="@+id/m_translate" android:title="@string/translate_missing" />
+    <item android:id="@+id/m_about" android:title="@string/about" />
+</menu>

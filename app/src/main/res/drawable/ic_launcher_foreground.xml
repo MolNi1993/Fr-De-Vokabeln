@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.82" android:scaleY="0.82">
+        <!-- Schatten -->
+        <group android:pivotX="47" android:pivotY="53" android:rotation="-12">
+            <path android:fillColor="#33000000" android:pathData="M35,35h34a5,5 0 0 1 5,5v32a5,5 0 0 1 -5,5h-34a5,5 0 0 1 -5,-5v-32a5,5 0 0 1 5,-5z" android:translateX="1.5" android:translateY="2.5" />
+        </group>
+        <!-- Karte Französisch -->
+        <group android:pivotX="47" android:pivotY="53" android:rotation="-12">
+            <clip-path android:pathData="M35,32h24a5,5 0 0 1 5,5v32a5,5 0 0 1 -5,5h-24a5,5 0 0 1 -5,-5v-32a5,5 0 0 1 5,-5z" />
+            <path android:fillColor="@color/fr_blue" android:pathData="M30,32h11.4v42h-11.4z" />
+            <path android:fillColor="#FFFFFF" android:pathData="M41.3,32h11.4v42h-11.4z" />
+            <path android:fillColor="@color/fr_red" android:pathData="M52.6,32h11.4v42h-11.4z" />
+        </group>
+        <group android:pivotX="47" android:pivotY="53" android:rotation="-12">
+            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.6" android:fillColor="#00000000"
+                android:pathData="M35,32h24a5,5 0 0 1 5,5v32a5,5 0 0 1 -5,5h-24a5,5 0 0 1 -5,-5v-32a5,5 0 0 1 5,-5z" />
+        </group>
+        <!-- Karte Deutsch -->
+        <group android:pivotX="63" android:pivotY="59" android:rotation="10">
+            <path android:fillColor="#40000000" android:pathData="M53,40h24a5,5 0 0 1 5,5v32a5,5 0 0 1 -5,5h-24a5,5 0 0 1 -5,-5v-32a5,5 0 0 1 5,-5z" android:translateX="1.5" android:translateY="2.5" />
+        </group>
+        <group android:pivotX="63" android:pivotY="59" android:rotation="10">
+            <clip-path android:pathData="M51,38h24a5,5 0 0 1 5,5v32a5,5 0 0 1 -5,5h-24a5,5 0 0 1 -5,-5v-32a5,5 0 0 1 5,-5z" />
+            <path android:fillColor="#111111" android:pathData="M46,38h34v14h-34z" />
+            <path android:fillColor="@color/de_red" android:pathData="M46,52h34v14h-34z" />
+            <path android:fillColor="@color/de_gold" android:pathData="M46,66h34v14h-34z" />
+        </group>
+        <group android:pivotX="63" android:pivotY="59" android:rotation="10">
+            <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:fillColor="#00000000"
+                android:pathData="M51,38h24a5,5 0 0 1 5,5v32a5,5 0 0 1 -5,5h-24a5,5 0 0 1 -5,-5v-32a5,5 0 0 1 5,-5z" />
+        </group>
+        <!-- Haken -->
+        <path android:fillColor="#FFFFFF" android:pathData="M72,74m-11.5,0a11.5,11.5 0 1 1 23,0a11.5,11.5 0 1 1 -23,0" />
+        <path android:fillColor="#16A34A" android:pathData="M72,74m-9.5,0a9.5,9.5 0 1 1 19,0a9.5,9.5 0 1 1 -19,0" />
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="3" android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:fillColor="#00000000" android:pathData="M67,74.5l3.5,3.5l6.5,-7" />
+    </group>
+</vector>

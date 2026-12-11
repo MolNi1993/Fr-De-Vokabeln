@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Vokabeln" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">#DBEAFE</item>
+        <item name="colorOnPrimaryContainer">#1E3A8A</item>
+        <item name="colorSecondary">#0F766E</item>
+        <item name="colorTertiary">#B45309</item>
+        <item name="actionBarStyle">@style/Vokabeln.ActionBar</item>
+        <item name="android:statusBarColor">@color/primary</item>
+    </style>
+    <style name="Vokabeln.ActionBar" parent="Widget.Material3.ActionBar.Solid">
+        <item name="background">@color/primary</item>
+        <item name="titleTextStyle">@style/Vokabeln.ActionBarTitle</item>
+        <item name="subtitleTextStyle">@style/Vokabeln.ActionBarSubtitle</item>
+    </style>
+    <style name="Vokabeln.ActionBarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@color/on_primary</item>
+    </style>
+    <style name="Vokabeln.ActionBarSubtitle" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">#DBEAFE</item>
+    </style>
+    <style name="Theme.Vokabeln.App" parent="Theme.Vokabeln" />
+</resources>

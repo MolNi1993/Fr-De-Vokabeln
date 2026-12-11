@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/m_export_lists" android:title="@string/export_lists" />
+    <item android:id="@+id/m_translate" android:title="@string/translate_missing" />
+    <item android:id="@+id/m_relearn_all" android:title="@string/relearn_all" />
+</menu>

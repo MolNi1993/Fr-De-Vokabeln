@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Sprache (eingeklappt) -->
+        <TextView style="@style/SettingsHeader" android:text="@string/set_language" />
+        <LinearLayout
+            android:id="@+id/rowLanguage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center_vertical"
+            android:minHeight="52dp"
+            android:orientation="horizontal"
+            android:paddingHorizontal="4dp">
+            <TextView
+                android:id="@+id/tvLanguage"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="?attr/textAppearanceBodyLarge" />
+            <TextView
+                android:id="@+id/tvLangArrow"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="▾"
+                android:textAppearance="?attr/textAppearanceTitleLarge" />
+        </LinearLayout>
+        <RadioGroup
+            android:id="@+id/rgLanguage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="8dp"
+            android:visibility="gone" />
+
+        <!-- Lernen -->
+        <TextView style="@style/SettingsHeader" android:text="@string/set_learning" />
+        <TextView
+            android:id="@+id/tvRequired"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAppearance="?attr/textAppearanceBodyLarge" />
+        <com.google.android.material.slider.Slider
+            android:id="@+id/slRequired"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stepSize="1"
+            android:valueFrom="1"
+            android:valueTo="10" />
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swResetOnWrong"
+            style="@style/SettingsSwitch"
+            android:text="@string/set_reset_on_wrong" />
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swTts"
+            style="@style/SettingsSwitch"
+            android:text="@string/set_tts" />
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swNotif"
+            style="@style/SettingsSwitch"
+            android:text="@string/set_notif_quiz" />
+        <TextView style="@style/SettingsHint" android:text="@string/set_notif_quiz_hint" />
+
+        <!-- V3: Spracheingabe -->
+        <TextView style="@style/SettingsHeader" android:text="@string/set_voice" />
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swVoiceAuto"
+            style="@style/SettingsSwitch"
+            android:text="@string/set_voice_auto" />
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swVoiceOffline"
+            style="@style/SettingsSwitch"
+            android:text="@string/set_voice_offline" />
+        <TextView style="@style/SettingsHint" android:text="@string/set_voice_hint" />
+
+        <!-- Antwortpruefung -->
+        <TextView style="@style/SettingsHeader" android:text="@string/set_checking" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/set_tolerance"
+            android:textAppearance="?attr/textAppearanceBodyLarge" />
+        <RadioGroup
+            android:id="@+id/rgTolerance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <RadioButton android:id="@+id/rbStrict" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/tol_strict" />
+            <RadioButton android:id="@+id/rbNormal" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/tol_normal" />
+            <RadioButton android:id="@+id/rbLenient" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/tol_lenient" />
+        </RadioGroup>
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swSynonyms"
+            style="@style/SettingsSwitch"
+            android:text="@string/set_synonyms" />
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swCase"
+            style="@style/SettingsSwitch"
+            android:text="@string/set_case" />
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swNoAuto"
+            style="@style/SettingsSwitch"
+            android:text="@string/set_no_autocorrect" />
+
+        <!-- Uebersetzungsquellen -->
+        <TextView style="@style/SettingsHeader" android:text="@string/set_sources" />
+        <!-- V4: DeepL als erste Quelle -->
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swDeepl"
+            style="@style/SettingsSwitch"
+            android:text="@string/set_deepl" />
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilDeeplKey"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox.Dense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/set_deepl_key"
+            app:endIconMode="password_toggle">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etDeeplKey"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:inputType="textPassword|textNoSuggestions"
+                android:textSize="14sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDeeplCheck"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="10dp"
+                android:text="@string/set_deepl_check" />
+            <TextView
+                android:id="@+id/tvDeeplStatus"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="?attr/textAppearanceBodySmall" />
+        </LinearLayout>
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swDeeplDict"
+            style="@style/SettingsSwitch"
+            android:text="@string/set_deepl_dict" />
+        <TextView style="@style/SettingsHint" android:text="@string/set_deepl_hint" />
+        <TextView
+            style="@style/SettingsHint"
+            android:layout_marginTop="12dp"
+            android:text="@string/set_fallbacks"
+            android:textStyle="bold" />
+        <TextView style="@style/SettingsHint" android:id="@+id/tvDictInfo" />
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swOnline"
+            style="@style/SettingsSwitch"
+            android:text="@string/set_online" />
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox.Dense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/set_mm_email">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textEmailAddress" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swMlkit"
+            style="@style/SettingsSwitch"
+            android:text="@string/set_mlkit" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMlkit"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/set_mlkit_download" />
+
+        <!-- Dateien -->
+        <TextView style="@style/SettingsHeader" android:text="@string/set_files" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/set_output"
+            android:textAppearance="?attr/textAppearanceBodyLarge" />
+        <TextView
+            android:id="@+id/tvOutput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textAppearance="?attr/textAppearanceBodyMedium"
+            android:textColor="?attr/colorPrimary" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnOutput"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:text="@string/set_output_choose" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnOutputReset"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/set_output_reset" />
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAllFiles"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/set_all_files" />
+        <TextView style="@style/SettingsHint" android:id="@+id/tvAllFiles" android:text="@string/set_all_files_hint" />
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swAutoExport"
+            style="@style/SettingsSwitch"
+            android:text="@string/set_auto_export" />
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swSubfolders"
+            style="@style/SettingsSwitch"
+            android:text="@string/set_subfolders" />
+
+        <TextView
+            android:id="@+id/tvVersion"
+            style="@style/SettingsHint"
+            android:layout_marginTop="20dp" />
+    </LinearLayout>
+</ScrollView>
